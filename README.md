@@ -250,4 +250,3 @@ Note: Votes are not reputation‑weighted; rep gates participation and imposes c
 
 
 
-License: MIT (or your proj
